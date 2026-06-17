@@ -1,0 +1,3038 @@
+[
+  {
+    "id": "ROOT",
+    "q": 0,
+    "r": 0,
+    "color": "neutral",
+    "meta": {
+      "id": "ROOT",
+      "parent_id": null,
+      "type": "root",
+      "description": "Корень дерева"
+    }
+  },
+  {
+    "id": "SCH_32",
+    "q": 0,
+    "r": -1,
+    "color": "green",
+    "meta": {
+      "id": "SCH_32",
+      "parent_id": "ROOT",
+      "type": "school",
+      "description": "Школа №32"
+    }
+  },
+  {
+    "id": "SCH_48",
+    "q": 1,
+    "r": -1,
+    "color": "green",
+    "meta": {
+      "id": "SCH_48",
+      "parent_id": "ROOT",
+      "type": "school",
+      "description": "Школа №48"
+    }
+  },
+  {
+    "id": "SCH_63",
+    "q": 1,
+    "r": 0,
+    "color": "green",
+    "meta": {
+      "id": "SCH_63",
+      "parent_id": "ROOT",
+      "type": "school",
+      "description": "Школа №63"
+    }
+  },
+  {
+    "id": "SCH_32_G5А",
+    "q": 1,
+    "r": -2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_32_G5А",
+      "parent_id": "SCH_32",
+      "type": "class",
+      "description": "5-А"
+    }
+  },
+  {
+    "id": "SCH_32_G5Б",
+    "q": 0,
+    "r": -2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_32_G5Б",
+      "parent_id": "SCH_32",
+      "type": "class",
+      "description": "5-Б"
+    }
+  },
+  {
+    "id": "SCH_32_G6А",
+    "q": -1,
+    "r": -1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_32_G6А",
+      "parent_id": "SCH_32",
+      "type": "class",
+      "description": "6-А"
+    }
+  },
+  {
+    "id": "SCH_32_G6Б",
+    "q": -1,
+    "r": 0,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_32_G6Б",
+      "parent_id": "SCH_32",
+      "type": "class",
+      "description": "6-Б"
+    }
+  },
+  {
+    "id": "SCH_32_G6В",
+    "q": 2,
+    "r": -1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_32_G6В",
+      "parent_id": "SCH_32",
+      "type": "class",
+      "description": "6-В"
+    }
+  },
+  {
+    "id": "SCH_32_G8А",
+    "q": 0,
+    "r": 1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_32_G8А",
+      "parent_id": "SCH_32",
+      "type": "class",
+      "description": "8-А"
+    }
+  },
+  {
+    "id": "SCH_32_G8Б",
+    "q": 2,
+    "r": -2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_32_G8Б",
+      "parent_id": "SCH_32",
+      "type": "class",
+      "description": "8-Б"
+    }
+  },
+  {
+    "id": "SCH_32_G10А",
+    "q": 2,
+    "r": -3,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_32_G10А",
+      "parent_id": "SCH_32",
+      "type": "class",
+      "description": "10-А"
+    }
+  },
+  {
+    "id": "SCH_32_G11А",
+    "q": -1,
+    "r": 1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_32_G11А",
+      "parent_id": "SCH_32",
+      "type": "class",
+      "description": "11-А"
+    }
+  },
+  {
+    "id": "SCH_48_G6А",
+    "q": 1,
+    "r": 1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G6А",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "6-А"
+    }
+  },
+  {
+    "id": "SCH_48_G6Б",
+    "q": 2,
+    "r": 0,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G6Б",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "6-Б"
+    }
+  },
+  {
+    "id": "SCH_48_G7А",
+    "q": 3,
+    "r": -1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G7А",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "7-А"
+    }
+  },
+  {
+    "id": "SCH_48_G8А",
+    "q": 1,
+    "r": -3,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G8А",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "8-А"
+    }
+  },
+  {
+    "id": "SCH_48_G9А",
+    "q": 3,
+    "r": -2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G9А",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "9-А"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б",
+    "q": 3,
+    "r": -3,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G9Б",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "9-Б"
+    }
+  },
+  {
+    "id": "SCH_48_G9В",
+    "q": -2,
+    "r": 2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G9В",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "9-В"
+    }
+  },
+  {
+    "id": "SCH_48_G10А",
+    "q": -1,
+    "r": 2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G10А",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "10-А"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б",
+    "q": -2,
+    "r": 1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G10Б",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "10-Б"
+    }
+  },
+  {
+    "id": "SCH_48_G11А",
+    "q": 0,
+    "r": 2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_48_G11А",
+      "parent_id": "SCH_48",
+      "type": "class",
+      "description": "11-А"
+    }
+  },
+  {
+    "id": "SCH_63_G5А",
+    "q": 3,
+    "r": 0,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G5А",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "5-А"
+    }
+  },
+  {
+    "id": "SCH_63_G6А",
+    "q": 2,
+    "r": 1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G6А",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "6-А"
+    }
+  },
+  {
+    "id": "SCH_63_G7А",
+    "q": 1,
+    "r": 2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G7А",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "7-А"
+    }
+  },
+  {
+    "id": "SCH_63_G7Б",
+    "q": 4,
+    "r": -3,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G7Б",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "7-Б"
+    }
+  },
+  {
+    "id": "SCH_63_G8А",
+    "q": -2,
+    "r": 0,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G8А",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "8-А"
+    }
+  },
+  {
+    "id": "SCH_63_G9А",
+    "q": 4,
+    "r": -2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G9А",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "9-А"
+    }
+  },
+  {
+    "id": "SCH_63_G9Б",
+    "q": 4,
+    "r": -1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G9Б",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "9-Б"
+    }
+  },
+  {
+    "id": "SCH_63_G10А",
+    "q": 4,
+    "r": 0,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G10А",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "10-А"
+    }
+  },
+  {
+    "id": "SCH_63_G10Б",
+    "q": 3,
+    "r": 1,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G10Б",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "10-Б"
+    }
+  },
+  {
+    "id": "SCH_63_G11А",
+    "q": 2,
+    "r": 2,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G11А",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "11-А"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б",
+    "q": -2,
+    "r": 3,
+    "color": "muted orange",
+    "meta": {
+      "id": "SCH_63_G11Б",
+      "parent_id": "SCH_63",
+      "type": "class",
+      "description": "11-Б"
+    }
+  },
+  {
+    "id": "SCH_32_G5А_STU_01",
+    "q": 3,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G5А_STU_01",
+      "parent_id": "SCH_32_G5А",
+      "type": "student",
+      "description": "Богдан Сковорода + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G5А_STU_02",
+    "q": 2,
+    "r": -4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G5А_STU_02",
+      "parent_id": "SCH_32_G5А",
+      "type": "student",
+      "description": "Надежда Хмельницкий + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G5А_STU_03",
+    "q": 1,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G5А_STU_03",
+      "parent_id": "SCH_32_G5А",
+      "type": "student",
+      "description": "Максим Шевченко + Инженерия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G5А_STU_04",
+    "q": 0,
+    "r": -3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G5А_STU_04",
+      "parent_id": "SCH_32_G5А",
+      "type": "student",
+      "description": "Татьяна Коваленко + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G5А_STU_05",
+    "q": -1,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G5А_STU_05",
+      "parent_id": "SCH_32_G5А",
+      "type": "student",
+      "description": "Ольга Кравченко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G5Б_STU_01",
+    "q": 0,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G5Б_STU_01",
+      "parent_id": "SCH_32_G5Б",
+      "type": "student",
+      "description": "Богдан Кравченко + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G5Б_STU_02",
+    "q": -1,
+    "r": -3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G5Б_STU_02",
+      "parent_id": "SCH_32_G5Б",
+      "type": "student",
+      "description": "Ольга Бондаренко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G5Б_STU_03",
+    "q": -2,
+    "r": -2,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G5Б_STU_03",
+      "parent_id": "SCH_32_G5Б",
+      "type": "student",
+      "description": "Сергей Мельник + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G5Б_STU_04",
+    "q": -2,
+    "r": -1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G5Б_STU_04",
+      "parent_id": "SCH_32_G5Б",
+      "type": "student",
+      "description": "Надежда Романенко + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G5Б_STU_05",
+    "q": 3,
+    "r": -5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G5Б_STU_05",
+      "parent_id": "SCH_32_G5Б",
+      "type": "student",
+      "description": "Мария Коцюбинский + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6А_STU_01",
+    "q": -3,
+    "r": 1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G6А_STU_01",
+      "parent_id": "SCH_32_G6А",
+      "type": "student",
+      "description": "Мария Коцюбинский + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6А_STU_02",
+    "q": -3,
+    "r": 0,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G6А_STU_02",
+      "parent_id": "SCH_32_G6А",
+      "type": "student",
+      "description": "Виктория Петренко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6А_STU_03",
+    "q": -3,
+    "r": -1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G6А_STU_03",
+      "parent_id": "SCH_32_G6А",
+      "type": "student",
+      "description": "Андрей Шевченко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G6А_STU_04",
+    "q": -3,
+    "r": 2,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G6А_STU_04",
+      "parent_id": "SCH_32_G6А",
+      "type": "student",
+      "description": "Николай Коцюбинский + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G6Б_STU_01",
+    "q": -1,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G6Б_STU_01",
+      "parent_id": "SCH_32_G6Б",
+      "type": "student",
+      "description": "Анна Бондаренко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6Б_STU_02",
+    "q": -3,
+    "r": 3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G6Б_STU_02",
+      "parent_id": "SCH_32_G6Б",
+      "type": "student",
+      "description": "Богдан Коваленко + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G6Б_STU_03",
+    "q": -4,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G6Б_STU_03",
+      "parent_id": "SCH_32_G6Б",
+      "type": "student",
+      "description": "Ольга Ткаченко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6Б_STU_04",
+    "q": -4,
+    "r": 2,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G6Б_STU_04",
+      "parent_id": "SCH_32_G6Б",
+      "type": "student",
+      "description": "Олег Бондаренко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G6В_STU_01",
+    "q": 5,
+    "r": -1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G6В_STU_01",
+      "parent_id": "SCH_32_G6В",
+      "type": "student",
+      "description": "Юрий Коцюбинский + Инженерия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G6В_STU_02",
+    "q": 5,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G6В_STU_02",
+      "parent_id": "SCH_32_G6В",
+      "type": "student",
+      "description": "Светлана Романенко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6В_STU_03",
+    "q": 5,
+    "r": -3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G6В_STU_03",
+      "parent_id": "SCH_32_G6В",
+      "type": "student",
+      "description": "Елена Хмельницкий + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6В_STU_04",
+    "q": 5,
+    "r": -4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G6В_STU_04",
+      "parent_id": "SCH_32_G6В",
+      "type": "student",
+      "description": "Светлана Сковорода + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6В_STU_05",
+    "q": 4,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G6В_STU_05",
+      "parent_id": "SCH_32_G6В",
+      "type": "student",
+      "description": "Максим Сковорода + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G6В_STU_06",
+    "q": 4,
+    "r": 1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G6В_STU_06",
+      "parent_id": "SCH_32_G6В",
+      "type": "student",
+      "description": "Виктория Романенко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6В_STU_07",
+    "q": 3,
+    "r": 2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G6В_STU_07",
+      "parent_id": "SCH_32_G6В",
+      "type": "student",
+      "description": "Юлия Ткаченко + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G6В_STU_08",
+    "q": 5,
+    "r": 0,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G6В_STU_08",
+      "parent_id": "SCH_32_G6В",
+      "type": "student",
+      "description": "Олег Коцюбинский + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G8А_STU_01",
+    "q": 0,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G8А_STU_01",
+      "parent_id": "SCH_32_G8А",
+      "type": "student",
+      "description": "Елена Франко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G8А_STU_02",
+    "q": 1,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G8А_STU_02",
+      "parent_id": "SCH_32_G8А",
+      "type": "student",
+      "description": "Надежда Кравченко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G8А_STU_03",
+    "q": 0,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G8А_STU_03",
+      "parent_id": "SCH_32_G8А",
+      "type": "student",
+      "description": "Елена Романенко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G8А_STU_04",
+    "q": -1,
+    "r": 4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G8А_STU_04",
+      "parent_id": "SCH_32_G8А",
+      "type": "student",
+      "description": "Юрий Шевченко + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G8А_STU_05",
+    "q": -2,
+    "r": 4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G8А_STU_05",
+      "parent_id": "SCH_32_G8А",
+      "type": "student",
+      "description": "Тарас Коцюбинский + Информатика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G8Б_STU_01",
+    "q": 5,
+    "r": -5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G8Б_STU_01",
+      "parent_id": "SCH_32_G8Б",
+      "type": "student",
+      "description": "Светлана Хмельницкий + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G8Б_STU_02",
+    "q": 4,
+    "r": -5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G8Б_STU_02",
+      "parent_id": "SCH_32_G8Б",
+      "type": "student",
+      "description": "Анна Коцюбинский + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G8Б_STU_03",
+    "q": 2,
+    "r": -5,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G8Б_STU_03",
+      "parent_id": "SCH_32_G8Б",
+      "type": "student",
+      "description": "Юрий Франко + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G8Б_STU_04",
+    "q": 6,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G8Б_STU_04",
+      "parent_id": "SCH_32_G8Б",
+      "type": "student",
+      "description": "Юлия Максименко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G8Б_STU_05",
+    "q": 6,
+    "r": -3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G8Б_STU_05",
+      "parent_id": "SCH_32_G8Б",
+      "type": "student",
+      "description": "Ольга Кравченко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G8Б_STU_06",
+    "q": 6,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G8Б_STU_06",
+      "parent_id": "SCH_32_G8Б",
+      "type": "student",
+      "description": "Тарас Ткаченко + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G10А_STU_01",
+    "q": 5,
+    "r": -6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G10А_STU_01",
+      "parent_id": "SCH_32_G10А",
+      "type": "student",
+      "description": "Виктория Коваленко + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G10А_STU_02",
+    "q": 4,
+    "r": -6,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G10А_STU_02",
+      "parent_id": "SCH_32_G10А",
+      "type": "student",
+      "description": "Олег Хмельницкий + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G10А_STU_03",
+    "q": 3,
+    "r": -6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G10А_STU_03",
+      "parent_id": "SCH_32_G10А",
+      "type": "student",
+      "description": "Юлия Коцюбинский + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G10А_STU_04",
+    "q": 2,
+    "r": -6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G10А_STU_04",
+      "parent_id": "SCH_32_G10А",
+      "type": "student",
+      "description": "Мария Сковорода + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G10А_STU_05",
+    "q": 1,
+    "r": -5,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G10А_STU_05",
+      "parent_id": "SCH_32_G10А",
+      "type": "student",
+      "description": "Тарас Романенко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G11А_STU_01",
+    "q": -3,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G11А_STU_01",
+      "parent_id": "SCH_32_G11А",
+      "type": "student",
+      "description": "Ольга Петренко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G11А_STU_02",
+    "q": -4,
+    "r": 4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G11А_STU_02",
+      "parent_id": "SCH_32_G11А",
+      "type": "student",
+      "description": "Иван Франко + Инженерия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G11А_STU_03",
+    "q": -4,
+    "r": 1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G11А_STU_03",
+      "parent_id": "SCH_32_G11А",
+      "type": "student",
+      "description": "Андрей Кравченко + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G11А_STU_04",
+    "q": -1,
+    "r": 5,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_32_G11А_STU_04",
+      "parent_id": "SCH_32_G11А",
+      "type": "student",
+      "description": "Андрей Иваненко + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_32_G11А_STU_05",
+    "q": -2,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G11А_STU_05",
+      "parent_id": "SCH_32_G11А",
+      "type": "student",
+      "description": "Елена Кравченко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G11А_STU_06",
+    "q": -3,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G11А_STU_06",
+      "parent_id": "SCH_32_G11А",
+      "type": "student",
+      "description": "Оксана Ткаченко + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_32_G11А_STU_07",
+    "q": -4,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_32_G11А_STU_07",
+      "parent_id": "SCH_32_G11А",
+      "type": "student",
+      "description": "Ольга Романенко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6А_STU_01",
+    "q": 1,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G6А_STU_01",
+      "parent_id": "SCH_48_G6А",
+      "type": "student",
+      "description": "Татьяна Кравченко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6А_STU_02",
+    "q": 2,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G6А_STU_02",
+      "parent_id": "SCH_48_G6А",
+      "type": "student",
+      "description": "Катерина Петренко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6А_STU_03",
+    "q": 0,
+    "r": 5,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G6А_STU_03",
+      "parent_id": "SCH_48_G6А",
+      "type": "student",
+      "description": "Максим Максименко + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G6А_STU_04",
+    "q": 1,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G6А_STU_04",
+      "parent_id": "SCH_48_G6А",
+      "type": "student",
+      "description": "Анна Мельник + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6А_STU_05",
+    "q": 2,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G6А_STU_05",
+      "parent_id": "SCH_48_G6А",
+      "type": "student",
+      "description": "Виктория Петренко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6А_STU_06",
+    "q": 3,
+    "r": 3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G6А_STU_06",
+      "parent_id": "SCH_48_G6А",
+      "type": "student",
+      "description": "Олег Шевченко + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G6А_STU_07",
+    "q": 4,
+    "r": 2,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G6А_STU_07",
+      "parent_id": "SCH_48_G6А",
+      "type": "student",
+      "description": "Иван Кравченко + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G6А_STU_08",
+    "q": 5,
+    "r": 1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G6А_STU_08",
+      "parent_id": "SCH_48_G6А",
+      "type": "student",
+      "description": "Иван Романенко + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G6А_STU_09",
+    "q": -4,
+    "r": 6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G6А_STU_09",
+      "parent_id": "SCH_48_G6А",
+      "type": "student",
+      "description": "Оксана Сковорода + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6Б_STU_01",
+    "q": 6,
+    "r": 0,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G6Б_STU_01",
+      "parent_id": "SCH_48_G6Б",
+      "type": "student",
+      "description": "Татьяна Кравченко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6Б_STU_02",
+    "q": 6,
+    "r": -1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G6Б_STU_02",
+      "parent_id": "SCH_48_G6Б",
+      "type": "student",
+      "description": "Юлия Петренко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6Б_STU_03",
+    "q": 2,
+    "r": 5,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G6Б_STU_03",
+      "parent_id": "SCH_48_G6Б",
+      "type": "student",
+      "description": "Николай Максименко + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G6Б_STU_04",
+    "q": 3,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G6Б_STU_04",
+      "parent_id": "SCH_48_G6Б",
+      "type": "student",
+      "description": "Юлия Хмельницкий + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6Б_STU_05",
+    "q": 4,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G6Б_STU_05",
+      "parent_id": "SCH_48_G6Б",
+      "type": "student",
+      "description": "Светлана Ткаченко + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G6Б_STU_06",
+    "q": 5,
+    "r": 2,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G6Б_STU_06",
+      "parent_id": "SCH_48_G6Б",
+      "type": "student",
+      "description": "Иван Франко + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G7А_STU_01",
+    "q": 7,
+    "r": -1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G7А_STU_01",
+      "parent_id": "SCH_48_G7А",
+      "type": "student",
+      "description": "Дмитрий Франко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G7А_STU_02",
+    "q": 7,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G7А_STU_02",
+      "parent_id": "SCH_48_G7А",
+      "type": "student",
+      "description": "Мария Франко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G7А_STU_03",
+    "q": 7,
+    "r": -3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G7А_STU_03",
+      "parent_id": "SCH_48_G7А",
+      "type": "student",
+      "description": "Богдан Максименко + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G7А_STU_04",
+    "q": 7,
+    "r": -4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G7А_STU_04",
+      "parent_id": "SCH_48_G7А",
+      "type": "student",
+      "description": "Виктория Мельник + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G7А_STU_05",
+    "q": 7,
+    "r": -5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G7А_STU_05",
+      "parent_id": "SCH_48_G7А",
+      "type": "student",
+      "description": "Ольга Коцюбинский + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G7А_STU_06",
+    "q": 6,
+    "r": -5,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G7А_STU_06",
+      "parent_id": "SCH_48_G7А",
+      "type": "student",
+      "description": "Богдан Ткаченко + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G7А_STU_07",
+    "q": 6,
+    "r": 1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G7А_STU_07",
+      "parent_id": "SCH_48_G7А",
+      "type": "student",
+      "description": "Павел Сковорода + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G7А_STU_08",
+    "q": 7,
+    "r": 0,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G7А_STU_08",
+      "parent_id": "SCH_48_G7А",
+      "type": "student",
+      "description": "Татьяна Шевченко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G7А_STU_09",
+    "q": 8,
+    "r": -1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G7А_STU_09",
+      "parent_id": "SCH_48_G7А",
+      "type": "student",
+      "description": "Юлия Шевченко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G8А_STU_01",
+    "q": -2,
+    "r": -3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G8А_STU_01",
+      "parent_id": "SCH_48_G8А",
+      "type": "student",
+      "description": "Дмитрий Максименко + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G8А_STU_02",
+    "q": -1,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G8А_STU_02",
+      "parent_id": "SCH_48_G8А",
+      "type": "student",
+      "description": "Артём Максименко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G8А_STU_03",
+    "q": 0,
+    "r": -5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G8А_STU_03",
+      "parent_id": "SCH_48_G8А",
+      "type": "student",
+      "description": "Ольга Сковорода + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G8А_STU_04",
+    "q": 1,
+    "r": -6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G8А_STU_04",
+      "parent_id": "SCH_48_G8А",
+      "type": "student",
+      "description": "Светлана Иваненко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G8А_STU_05",
+    "q": -3,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G8А_STU_05",
+      "parent_id": "SCH_48_G8А",
+      "type": "student",
+      "description": "Елена Петренко + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9А_STU_01",
+    "q": 7,
+    "r": -6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9А_STU_01",
+      "parent_id": "SCH_48_G9А",
+      "type": "student",
+      "description": "Ирина Франко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9А_STU_02",
+    "q": 6,
+    "r": -6,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9А_STU_02",
+      "parent_id": "SCH_48_G9А",
+      "type": "student",
+      "description": "Богдан Петренко + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9А_STU_03",
+    "q": 8,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9А_STU_03",
+      "parent_id": "SCH_48_G9А",
+      "type": "student",
+      "description": "Виктория Коцюбинский + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9А_STU_04",
+    "q": 8,
+    "r": -3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9А_STU_04",
+      "parent_id": "SCH_48_G9А",
+      "type": "student",
+      "description": "Тарас Хмельницкий + Информатика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9А_STU_05",
+    "q": 8,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9А_STU_05",
+      "parent_id": "SCH_48_G9А",
+      "type": "student",
+      "description": "Сергей Коваленко + Инженерия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9А_STU_06",
+    "q": 3,
+    "r": -7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9А_STU_06",
+      "parent_id": "SCH_48_G9А",
+      "type": "student",
+      "description": "Анна Бондаренко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9А_STU_07",
+    "q": 8,
+    "r": -5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9А_STU_07",
+      "parent_id": "SCH_48_G9А",
+      "type": "student",
+      "description": "Елена Ткаченко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9А_STU_08",
+    "q": 8,
+    "r": -6,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9А_STU_08",
+      "parent_id": "SCH_48_G9А",
+      "type": "student",
+      "description": "Павел Иваненко + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9А_STU_09",
+    "q": 4,
+    "r": -7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9А_STU_09",
+      "parent_id": "SCH_48_G9А",
+      "type": "student",
+      "description": "Надежда Бондаренко + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б_STU_01",
+    "q": 5,
+    "r": -7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9Б_STU_01",
+      "parent_id": "SCH_48_G9Б",
+      "type": "student",
+      "description": "Ольга Сковорода + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б_STU_02",
+    "q": 7,
+    "r": -7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9Б_STU_02",
+      "parent_id": "SCH_48_G9Б",
+      "type": "student",
+      "description": "Елена Шевченко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б_STU_03",
+    "q": 6,
+    "r": -7,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9Б_STU_03",
+      "parent_id": "SCH_48_G9Б",
+      "type": "student",
+      "description": "Николай Максименко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б_STU_04",
+    "q": 2,
+    "r": -7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9Б_STU_04",
+      "parent_id": "SCH_48_G9Б",
+      "type": "student",
+      "description": "Ольга Коцюбинский + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б_STU_05",
+    "q": 3,
+    "r": -8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9Б_STU_05",
+      "parent_id": "SCH_48_G9Б",
+      "type": "student",
+      "description": "Богдан Хмельницкий + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б_STU_06",
+    "q": 4,
+    "r": -8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9Б_STU_06",
+      "parent_id": "SCH_48_G9Б",
+      "type": "student",
+      "description": "Татьяна Коцюбинский + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б_STU_07",
+    "q": 5,
+    "r": -8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9Б_STU_07",
+      "parent_id": "SCH_48_G9Б",
+      "type": "student",
+      "description": "Максим Коцюбинский + Информатика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б_STU_08",
+    "q": 8,
+    "r": -7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9Б_STU_08",
+      "parent_id": "SCH_48_G9Б",
+      "type": "student",
+      "description": "Ирина Шевченко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9Б_STU_09",
+    "q": 6,
+    "r": -8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9Б_STU_09",
+      "parent_id": "SCH_48_G9Б",
+      "type": "student",
+      "description": "Сергей Кравченко + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9В_STU_01",
+    "q": -5,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9В_STU_01",
+      "parent_id": "SCH_48_G9В",
+      "type": "student",
+      "description": "Юлия Петренко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9В_STU_02",
+    "q": -5,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9В_STU_02",
+      "parent_id": "SCH_48_G9В",
+      "type": "student",
+      "description": "Ирина Ткаченко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9В_STU_03",
+    "q": -5,
+    "r": 3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9В_STU_03",
+      "parent_id": "SCH_48_G9В",
+      "type": "student",
+      "description": "Богдан Максименко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9В_STU_04",
+    "q": -5,
+    "r": 2,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9В_STU_04",
+      "parent_id": "SCH_48_G9В",
+      "type": "student",
+      "description": "Дмитрий Бондаренко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9В_STU_05",
+    "q": -5,
+    "r": 6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9В_STU_05",
+      "parent_id": "SCH_48_G9В",
+      "type": "student",
+      "description": "Анна Иваненко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9В_STU_06",
+    "q": -6,
+    "r": 6,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G9В_STU_06",
+      "parent_id": "SCH_48_G9В",
+      "type": "student",
+      "description": "Сергей Мельник + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G9В_STU_07",
+    "q": -6,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9В_STU_07",
+      "parent_id": "SCH_48_G9В",
+      "type": "student",
+      "description": "Ольга Хмельницкий + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G9В_STU_08",
+    "q": -3,
+    "r": 6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G9В_STU_08",
+      "parent_id": "SCH_48_G9В",
+      "type": "student",
+      "description": "Надежда Сковорода + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G10А_STU_01",
+    "q": -2,
+    "r": 6,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G10А_STU_01",
+      "parent_id": "SCH_48_G10А",
+      "type": "student",
+      "description": "Богдан Сковорода + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G10А_STU_02",
+    "q": -1,
+    "r": 6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G10А_STU_02",
+      "parent_id": "SCH_48_G10А",
+      "type": "student",
+      "description": "Надежда Петренко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G10А_STU_03",
+    "q": -6,
+    "r": 7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G10А_STU_03",
+      "parent_id": "SCH_48_G10А",
+      "type": "student",
+      "description": "Надежда Сковорода + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G10А_STU_04",
+    "q": -5,
+    "r": 7,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G10А_STU_04",
+      "parent_id": "SCH_48_G10А",
+      "type": "student",
+      "description": "Андрей Коваленко + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G10А_STU_05",
+    "q": -4,
+    "r": 7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G10А_STU_05",
+      "parent_id": "SCH_48_G10А",
+      "type": "student",
+      "description": "Ирина Ткаченко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_01",
+    "q": -5,
+    "r": 1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_01",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Анна Мельник + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_02",
+    "q": -4,
+    "r": 0,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_02",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Олег Максименко + Информатика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_03",
+    "q": -6,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_03",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Анна Петренко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_04",
+    "q": -6,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_04",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Виктория Бондаренко + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_05",
+    "q": -6,
+    "r": 2,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_05",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Иван Мельник + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_06",
+    "q": -6,
+    "r": 1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_06",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Богдан Коцюбинский + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_07",
+    "q": -5,
+    "r": 0,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_07",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Татьяна Ткаченко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_08",
+    "q": -4,
+    "r": -1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_08",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Максим Франко + Информатика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_09",
+    "q": -7,
+    "r": 6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_09",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Мария Ткаченко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G10Б_STU_10",
+    "q": -7,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G10Б_STU_10",
+      "parent_id": "SCH_48_G10Б",
+      "type": "student",
+      "description": "Светлана Кравченко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G11А_STU_01",
+    "q": 0,
+    "r": 6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G11А_STU_01",
+      "parent_id": "SCH_48_G11А",
+      "type": "student",
+      "description": "Надежда Петренко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_48_G11А_STU_02",
+    "q": -3,
+    "r": 7,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_48_G11А_STU_02",
+      "parent_id": "SCH_48_G11А",
+      "type": "student",
+      "description": "Павел Мельник + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_48_G11А_STU_03",
+    "q": -2,
+    "r": 7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_48_G11А_STU_03",
+      "parent_id": "SCH_48_G11А",
+      "type": "student",
+      "description": "Юлия Хмельницкий + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G5А_STU_01",
+    "q": 8,
+    "r": 0,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G5А_STU_01",
+      "parent_id": "SCH_63_G5А",
+      "type": "student",
+      "description": "Юрий Максименко + Информатика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G5А_STU_02",
+    "q": 7,
+    "r": 1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G5А_STU_02",
+      "parent_id": "SCH_63_G5А",
+      "type": "student",
+      "description": "Павел Ткаченко + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G5А_STU_03",
+    "q": 6,
+    "r": 2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G5А_STU_03",
+      "parent_id": "SCH_63_G5А",
+      "type": "student",
+      "description": "Светлана Романенко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G5А_STU_04",
+    "q": 5,
+    "r": 3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G5А_STU_04",
+      "parent_id": "SCH_63_G5А",
+      "type": "student",
+      "description": "Иван Коцюбинский + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G5А_STU_05",
+    "q": 4,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G5А_STU_05",
+      "parent_id": "SCH_63_G5А",
+      "type": "student",
+      "description": "Надежда Шевченко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G5А_STU_06",
+    "q": 3,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G5А_STU_06",
+      "parent_id": "SCH_63_G5А",
+      "type": "student",
+      "description": "Ольга Иваненко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G5А_STU_07",
+    "q": 9,
+    "r": -6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G5А_STU_07",
+      "parent_id": "SCH_63_G5А",
+      "type": "student",
+      "description": "Анна Шевченко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G5А_STU_08",
+    "q": 9,
+    "r": -5,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G5А_STU_08",
+      "parent_id": "SCH_63_G5А",
+      "type": "student",
+      "description": "Богдан Кравченко + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G5А_STU_09",
+    "q": 9,
+    "r": -4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G5А_STU_09",
+      "parent_id": "SCH_63_G5А",
+      "type": "student",
+      "description": "Мария Иваненко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G6А_STU_01",
+    "q": 2,
+    "r": 6,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G6А_STU_01",
+      "parent_id": "SCH_63_G6А",
+      "type": "student",
+      "description": "Юрий Франко + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G6А_STU_02",
+    "q": 1,
+    "r": 6,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G6А_STU_02",
+      "parent_id": "SCH_63_G6А",
+      "type": "student",
+      "description": "Сергей Франко + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G6А_STU_03",
+    "q": 8,
+    "r": 1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G6А_STU_03",
+      "parent_id": "SCH_63_G6А",
+      "type": "student",
+      "description": "Павел Коцюбинский + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G6А_STU_04",
+    "q": 7,
+    "r": 2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G6А_STU_04",
+      "parent_id": "SCH_63_G6А",
+      "type": "student",
+      "description": "Виктория Петренко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G6А_STU_05",
+    "q": 6,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G6А_STU_05",
+      "parent_id": "SCH_63_G6А",
+      "type": "student",
+      "description": "Ольга Романенко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G6А_STU_06",
+    "q": 5,
+    "r": 4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G6А_STU_06",
+      "parent_id": "SCH_63_G6А",
+      "type": "student",
+      "description": "Богдан Максименко + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G6А_STU_07",
+    "q": 4,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G6А_STU_07",
+      "parent_id": "SCH_63_G6А",
+      "type": "student",
+      "description": "Оксана Петренко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G6А_STU_08",
+    "q": 3,
+    "r": 6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G6А_STU_08",
+      "parent_id": "SCH_63_G6А",
+      "type": "student",
+      "description": "Катерина Бондаренко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G6А_STU_09",
+    "q": 2,
+    "r": 7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G6А_STU_09",
+      "parent_id": "SCH_63_G6А",
+      "type": "student",
+      "description": "Ирина Бондаренко + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G7А_STU_01",
+    "q": 1,
+    "r": 7,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G7А_STU_01",
+      "parent_id": "SCH_63_G7А",
+      "type": "student",
+      "description": "Артём Франко + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G7А_STU_02",
+    "q": 0,
+    "r": 7,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G7А_STU_02",
+      "parent_id": "SCH_63_G7А",
+      "type": "student",
+      "description": "Максим Романенко + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G7А_STU_03",
+    "q": -1,
+    "r": 7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G7А_STU_03",
+      "parent_id": "SCH_63_G7А",
+      "type": "student",
+      "description": "Елена Шевченко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G7А_STU_04",
+    "q": -5,
+    "r": 8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G7А_STU_04",
+      "parent_id": "SCH_63_G7А",
+      "type": "student",
+      "description": "Ольга Коваленко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G7А_STU_05",
+    "q": 1,
+    "r": 8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G7А_STU_05",
+      "parent_id": "SCH_63_G7А",
+      "type": "student",
+      "description": "Мария Сковорода + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G7А_STU_06",
+    "q": -4,
+    "r": 8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G7А_STU_06",
+      "parent_id": "SCH_63_G7А",
+      "type": "student",
+      "description": "Мария Коцюбинский + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G7А_STU_07",
+    "q": 0,
+    "r": 8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G7А_STU_07",
+      "parent_id": "SCH_63_G7А",
+      "type": "student",
+      "description": "Олег Иваненко + Инженерия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G7Б_STU_01",
+    "q": 7,
+    "r": -8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G7Б_STU_01",
+      "parent_id": "SCH_63_G7Б",
+      "type": "student",
+      "description": "Иван Максименко + Инженерия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G7Б_STU_02",
+    "q": 8,
+    "r": -8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G7Б_STU_02",
+      "parent_id": "SCH_63_G7Б",
+      "type": "student",
+      "description": "Сергей Коваленко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G7Б_STU_03",
+    "q": 9,
+    "r": -8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G7Б_STU_03",
+      "parent_id": "SCH_63_G7Б",
+      "type": "student",
+      "description": "Ольга Франко + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G7Б_STU_04",
+    "q": 9,
+    "r": -7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G7Б_STU_04",
+      "parent_id": "SCH_63_G7Б",
+      "type": "student",
+      "description": "Ирина Коваленко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G7Б_STU_05",
+    "q": 9,
+    "r": -3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G7Б_STU_05",
+      "parent_id": "SCH_63_G7Б",
+      "type": "student",
+      "description": "Татьяна Ткаченко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G7Б_STU_06",
+    "q": 4,
+    "r": -9,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G7Б_STU_06",
+      "parent_id": "SCH_63_G7Б",
+      "type": "student",
+      "description": "Светлана Иваненко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_01",
+    "q": -2,
+    "r": -4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G8А_STU_01",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Катерина Франко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_02",
+    "q": -3,
+    "r": -3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G8А_STU_02",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Юлия Кравченко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_03",
+    "q": -4,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G8А_STU_03",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Оксана Мельник + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_04",
+    "q": -5,
+    "r": -1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G8А_STU_04",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Тарас Петренко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_05",
+    "q": -6,
+    "r": 0,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G8А_STU_05",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Виктория Бондаренко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_06",
+    "q": -1,
+    "r": -5,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G8А_STU_06",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Богдан Коваленко + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_07",
+    "q": -2,
+    "r": -5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G8А_STU_07",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Оксана Коцюбинский + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_08",
+    "q": -3,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G8А_STU_08",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Тарас Ткаченко + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_09",
+    "q": -4,
+    "r": -3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G8А_STU_09",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Иван Максименко + Информатика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G8А_STU_10",
+    "q": -5,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G8А_STU_10",
+      "parent_id": "SCH_63_G8А",
+      "type": "student",
+      "description": "Татьяна Иваненко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9А_STU_01",
+    "q": 9,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9А_STU_01",
+      "parent_id": "SCH_63_G9А",
+      "type": "student",
+      "description": "Надежда Коваленко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9А_STU_02",
+    "q": 10,
+    "r": -8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9А_STU_02",
+      "parent_id": "SCH_63_G9А",
+      "type": "student",
+      "description": "Елена Мельник + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9А_STU_03",
+    "q": 10,
+    "r": -7,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G9А_STU_03",
+      "parent_id": "SCH_63_G9А",
+      "type": "student",
+      "description": "Максим Кравченко + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G9А_STU_04",
+    "q": 10,
+    "r": -6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9А_STU_04",
+      "parent_id": "SCH_63_G9А",
+      "type": "student",
+      "description": "Мария Бондаренко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9А_STU_05",
+    "q": 10,
+    "r": -5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9А_STU_05",
+      "parent_id": "SCH_63_G9А",
+      "type": "student",
+      "description": "Надежда Мельник + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9А_STU_06",
+    "q": 10,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G9А_STU_06",
+      "parent_id": "SCH_63_G9А",
+      "type": "student",
+      "description": "Тарас Бондаренко + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G9А_STU_07",
+    "q": 10,
+    "r": -3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G9А_STU_07",
+      "parent_id": "SCH_63_G9А",
+      "type": "student",
+      "description": "Юрий Сковорода + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G9А_STU_08",
+    "q": 10,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9А_STU_08",
+      "parent_id": "SCH_63_G9А",
+      "type": "student",
+      "description": "Светлана Сковорода + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9Б_STU_01",
+    "q": 9,
+    "r": -1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9Б_STU_01",
+      "parent_id": "SCH_63_G9Б",
+      "type": "student",
+      "description": "Мария Кравченко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9Б_STU_02",
+    "q": 10,
+    "r": -1,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G9Б_STU_02",
+      "parent_id": "SCH_63_G9Б",
+      "type": "student",
+      "description": "Тарас Кравченко + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G9Б_STU_03",
+    "q": 9,
+    "r": 0,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9Б_STU_03",
+      "parent_id": "SCH_63_G9Б",
+      "type": "student",
+      "description": "Оксана Петренко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9Б_STU_04",
+    "q": 11,
+    "r": -8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G9Б_STU_04",
+      "parent_id": "SCH_63_G9Б",
+      "type": "student",
+      "description": "Богдан Коцюбинский + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G9Б_STU_05",
+    "q": 11,
+    "r": -7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9Б_STU_05",
+      "parent_id": "SCH_63_G9Б",
+      "type": "student",
+      "description": "Юлия Романенко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9Б_STU_06",
+    "q": 11,
+    "r": -6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9Б_STU_06",
+      "parent_id": "SCH_63_G9Б",
+      "type": "student",
+      "description": "Елена Бондаренко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9Б_STU_07",
+    "q": 11,
+    "r": -5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G9Б_STU_07",
+      "parent_id": "SCH_63_G9Б",
+      "type": "student",
+      "description": "Светлана Максименко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G9Б_STU_08",
+    "q": 11,
+    "r": -4,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G9Б_STU_08",
+      "parent_id": "SCH_63_G9Б",
+      "type": "student",
+      "description": "Иван Мельник + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_01",
+    "q": 10,
+    "r": 0,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G10А_STU_01",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Сергей Мельник + Инженерия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_02",
+    "q": 9,
+    "r": 1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10А_STU_02",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Ирина Франко + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_03",
+    "q": 8,
+    "r": 2,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G10А_STU_03",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Иван Иваненко + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_04",
+    "q": 7,
+    "r": 3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G10А_STU_04",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Артём Коваленко + Информатика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_05",
+    "q": 6,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10А_STU_05",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Катерина Мельник + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_06",
+    "q": 5,
+    "r": 5,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G10А_STU_06",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Богдан Максименко + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_07",
+    "q": 4,
+    "r": 6,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10А_STU_07",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Мария Коваленко + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_08",
+    "q": 11,
+    "r": -3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10А_STU_08",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Юлия Франко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_09",
+    "q": 11,
+    "r": -2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10А_STU_09",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Катерина Шевченко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_10",
+    "q": 11,
+    "r": -1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10А_STU_10",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Ирина Бондаренко + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10А_STU_11",
+    "q": 11,
+    "r": 0,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10А_STU_11",
+      "parent_id": "SCH_63_G10А",
+      "type": "student",
+      "description": "Надежда Мельник + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10Б_STU_01",
+    "q": 3,
+    "r": 7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10Б_STU_01",
+      "parent_id": "SCH_63_G10Б",
+      "type": "student",
+      "description": "Ольга Максименко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10Б_STU_02",
+    "q": 10,
+    "r": 1,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10Б_STU_02",
+      "parent_id": "SCH_63_G10Б",
+      "type": "student",
+      "description": "Светлана Сковорода + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10Б_STU_03",
+    "q": 9,
+    "r": 2,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G10Б_STU_03",
+      "parent_id": "SCH_63_G10Б",
+      "type": "student",
+      "description": "Андрей Коваленко + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G10Б_STU_04",
+    "q": 8,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10Б_STU_04",
+      "parent_id": "SCH_63_G10Б",
+      "type": "student",
+      "description": "Виктория Мельник + Астрономия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10Б_STU_05",
+    "q": 7,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10Б_STU_05",
+      "parent_id": "SCH_63_G10Б",
+      "type": "student",
+      "description": "Анна Бондаренко + Инженерия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10Б_STU_06",
+    "q": 6,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G10Б_STU_06",
+      "parent_id": "SCH_63_G10Б",
+      "type": "student",
+      "description": "Ирина Иваненко + Химия <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G10Б_STU_07",
+    "q": 5,
+    "r": 6,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G10Б_STU_07",
+      "parent_id": "SCH_63_G10Б",
+      "type": "student",
+      "description": "Дмитрий Хмельницкий + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G10Б_STU_08",
+    "q": 4,
+    "r": 7,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G10Б_STU_08",
+      "parent_id": "SCH_63_G10Б",
+      "type": "student",
+      "description": "Павел Иваненко + Биология <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11А_STU_01",
+    "q": 2,
+    "r": 8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11А_STU_01",
+      "parent_id": "SCH_63_G11А",
+      "type": "student",
+      "description": "Ирина Бондаренко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11А_STU_02",
+    "q": -3,
+    "r": 8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G11А_STU_02",
+      "parent_id": "SCH_63_G11А",
+      "type": "student",
+      "description": "Николай Романенко + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11А_STU_03",
+    "q": -1,
+    "r": 8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11А_STU_03",
+      "parent_id": "SCH_63_G11А",
+      "type": "student",
+      "description": "Ольга Франко + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11А_STU_04",
+    "q": -2,
+    "r": 8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G11А_STU_04",
+      "parent_id": "SCH_63_G11А",
+      "type": "student",
+      "description": "Богдан Максименко + Робототехника <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11А_STU_05",
+    "q": 3,
+    "r": 8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11А_STU_05",
+      "parent_id": "SCH_63_G11А",
+      "type": "student",
+      "description": "Оксана Франко + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11А_STU_06",
+    "q": 2,
+    "r": 9,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G11А_STU_06",
+      "parent_id": "SCH_63_G11А",
+      "type": "student",
+      "description": "Артём Франко + Физика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11А_STU_07",
+    "q": -5,
+    "r": 9,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G11А_STU_07",
+      "parent_id": "SCH_63_G11А",
+      "type": "student",
+      "description": "Богдан Хмельницкий + Химия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11А_STU_08",
+    "q": 1,
+    "r": 9,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11А_STU_08",
+      "parent_id": "SCH_63_G11А",
+      "type": "student",
+      "description": "Светлана Петренко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11А_STU_09",
+    "q": -4,
+    "r": 9,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11А_STU_09",
+      "parent_id": "SCH_63_G11А",
+      "type": "student",
+      "description": "Надежда Ткаченко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_01",
+    "q": -7,
+    "r": 3,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_01",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Виктория Ткаченко + Робототехника <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_02",
+    "q": -7,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_02",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Катерина Петренко + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_03",
+    "q": -7,
+    "r": 7,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_03",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Оксана Бондаренко + Информатика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_04",
+    "q": -7,
+    "r": 8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_04",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Богдан Иваненко + Инженерия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_05",
+    "q": -6,
+    "r": 8,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_05",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Юрий Ткаченко + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_06",
+    "q": -7,
+    "r": 2,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_06",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Юлия Петренко + Физика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_07",
+    "q": -8,
+    "r": 3,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_07",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Юрий Максименко + Математика <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_08",
+    "q": -8,
+    "r": 4,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_08",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Мария Хмельницкий + Математика <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_09",
+    "q": -8,
+    "r": 5,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_09",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Светлана Бондаренко + Биология <g:f>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_10",
+    "q": -8,
+    "r": 6,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_10",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Богдан Петренко + Инженерия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_11",
+    "q": -8,
+    "r": 7,
+    "color": "blue",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_11",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Тарас Коцюбинский + Астрономия <g:m>"
+    }
+  },
+  {
+    "id": "SCH_63_G11Б_STU_12",
+    "q": -8,
+    "r": 8,
+    "color": "pink",
+    "meta": {
+      "id": "SCH_63_G11Б_STU_12",
+      "parent_id": "SCH_63_G11Б",
+      "type": "student",
+      "description": "Елена Максименко + Физика <g:f>"
+    }
+  }
+]

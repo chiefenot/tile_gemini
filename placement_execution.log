@@ -1,0 +1,3544 @@
+[
+  {
+    "step_id": 1,
+    "action": "place",
+    "node_id": "ROOT",
+    "node_type": "root",
+    "parent_id": null,
+    "position": [
+      0,
+      0
+    ],
+    "phase_id": "PHASE_ROOT",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 2,
+    "action": "place",
+    "node_id": "SCH_32",
+    "node_type": "school",
+    "parent_id": "ROOT",
+    "position": [
+      0,
+      -1
+    ],
+    "phase_id": "PHASE_ROOT",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 3,
+    "action": "place",
+    "node_id": "SCH_48",
+    "node_type": "school",
+    "parent_id": "ROOT",
+    "position": [
+      1,
+      -1
+    ],
+    "phase_id": "PHASE_ROOT",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 4,
+    "action": "place",
+    "node_id": "SCH_63",
+    "node_type": "school",
+    "parent_id": "ROOT",
+    "position": [
+      1,
+      0
+    ],
+    "phase_id": "PHASE_ROOT",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 5,
+    "action": "place",
+    "node_id": "SCH_32_G5А",
+    "node_type": "class",
+    "parent_id": "SCH_32",
+    "position": [
+      1,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_32",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 6,
+    "action": "place",
+    "node_id": "SCH_32_G5Б",
+    "node_type": "class",
+    "parent_id": "SCH_32",
+    "position": [
+      0,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_32",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 7,
+    "action": "place",
+    "node_id": "SCH_32_G6А",
+    "node_type": "class",
+    "parent_id": "SCH_32",
+    "position": [
+      -1,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_32",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 8,
+    "action": "place",
+    "node_id": "SCH_32_G6Б",
+    "node_type": "class",
+    "parent_id": "SCH_32",
+    "position": [
+      -1,
+      0
+    ],
+    "phase_id": "PHASE_SCH_32",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 9,
+    "action": "place",
+    "node_id": "SCH_32_G6В",
+    "node_type": "class",
+    "parent_id": "SCH_32",
+    "position": [
+      2,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_32",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 10,
+    "action": "place",
+    "node_id": "SCH_32_G8А",
+    "node_type": "class",
+    "parent_id": "SCH_32",
+    "position": [
+      0,
+      1
+    ],
+    "phase_id": "PHASE_SCH_32",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 11,
+    "action": "place",
+    "node_id": "SCH_32_G8Б",
+    "node_type": "class",
+    "parent_id": "SCH_32",
+    "position": [
+      2,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_32",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 12,
+    "action": "place",
+    "node_id": "SCH_32_G10А",
+    "node_type": "class",
+    "parent_id": "SCH_32",
+    "position": [
+      2,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_32",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 13,
+    "action": "place",
+    "node_id": "SCH_32_G11А",
+    "node_type": "class",
+    "parent_id": "SCH_32",
+    "position": [
+      -1,
+      1
+    ],
+    "phase_id": "PHASE_SCH_32",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 14,
+    "action": "place",
+    "node_id": "SCH_48_G6А",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      1,
+      1
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 15,
+    "action": "place",
+    "node_id": "SCH_48_G6Б",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      2,
+      0
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 16,
+    "action": "place",
+    "node_id": "SCH_48_G7А",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      3,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 17,
+    "action": "place",
+    "node_id": "SCH_48_G8А",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      1,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 18,
+    "action": "place",
+    "node_id": "SCH_48_G9А",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      3,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 19,
+    "action": "place",
+    "node_id": "SCH_48_G9Б",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      3,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 20,
+    "action": "place",
+    "node_id": "SCH_48_G9В",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      -2,
+      2
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 21,
+    "action": "place",
+    "node_id": "SCH_48_G10А",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      -1,
+      2
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 22,
+    "action": "place",
+    "node_id": "SCH_48_G10Б",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      -2,
+      1
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 23,
+    "action": "place",
+    "node_id": "SCH_48_G11А",
+    "node_type": "class",
+    "parent_id": "SCH_48",
+    "position": [
+      0,
+      2
+    ],
+    "phase_id": "PHASE_SCH_48",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 24,
+    "action": "place",
+    "node_id": "SCH_63_G5А",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      3,
+      0
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 25,
+    "action": "place",
+    "node_id": "SCH_63_G6А",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      2,
+      1
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 26,
+    "action": "place",
+    "node_id": "SCH_63_G7А",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      1,
+      2
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 27,
+    "action": "place",
+    "node_id": "SCH_63_G7Б",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      4,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 28,
+    "action": "place",
+    "node_id": "SCH_63_G8А",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      -2,
+      0
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 29,
+    "action": "place",
+    "node_id": "SCH_63_G9А",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      4,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 30,
+    "action": "place",
+    "node_id": "SCH_63_G9Б",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      4,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 31,
+    "action": "place",
+    "node_id": "SCH_63_G10А",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      4,
+      0
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 32,
+    "action": "place",
+    "node_id": "SCH_63_G10Б",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      3,
+      1
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 33,
+    "action": "place",
+    "node_id": "SCH_63_G11А",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      2,
+      2
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 34,
+    "action": "place",
+    "node_id": "SCH_63_G11Б",
+    "node_type": "class",
+    "parent_id": "SCH_63",
+    "position": [
+      -2,
+      3
+    ],
+    "phase_id": "PHASE_SCH_63",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 35,
+    "action": "place",
+    "node_id": "SCH_32_G5А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5А",
+    "position": [
+      3,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_32_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 36,
+    "action": "place",
+    "node_id": "SCH_32_G5А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5А",
+    "position": [
+      2,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_32_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 37,
+    "action": "place",
+    "node_id": "SCH_32_G5А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5А",
+    "position": [
+      1,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_32_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 38,
+    "action": "place",
+    "node_id": "SCH_32_G5А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5А",
+    "position": [
+      0,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_32_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 39,
+    "action": "place",
+    "node_id": "SCH_32_G5А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5А",
+    "position": [
+      -1,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_32_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 40,
+    "action": "place",
+    "node_id": "SCH_32_G5Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5Б",
+    "position": [
+      0,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_32_G5Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 41,
+    "action": "place",
+    "node_id": "SCH_32_G5Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5Б",
+    "position": [
+      -1,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_32_G5Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 42,
+    "action": "place",
+    "node_id": "SCH_32_G5Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5Б",
+    "position": [
+      -2,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_32_G5Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 43,
+    "action": "place",
+    "node_id": "SCH_32_G5Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5Б",
+    "position": [
+      -2,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_32_G5Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 44,
+    "action": "place",
+    "node_id": "SCH_32_G5Б_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_32_G5Б",
+    "position": [
+      3,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_32_G5Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 45,
+    "action": "place",
+    "node_id": "SCH_32_G6А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6А",
+    "position": [
+      -3,
+      1
+    ],
+    "phase_id": "PHASE_SCH_32_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 46,
+    "action": "place",
+    "node_id": "SCH_32_G6А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6А",
+    "position": [
+      -3,
+      0
+    ],
+    "phase_id": "PHASE_SCH_32_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 47,
+    "action": "place",
+    "node_id": "SCH_32_G6А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6А",
+    "position": [
+      -3,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_32_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 48,
+    "action": "place",
+    "node_id": "SCH_32_G6А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6А",
+    "position": [
+      -3,
+      2
+    ],
+    "phase_id": "PHASE_SCH_32_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 49,
+    "action": "place",
+    "node_id": "SCH_32_G6Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6Б",
+    "position": [
+      -1,
+      3
+    ],
+    "phase_id": "PHASE_SCH_32_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 50,
+    "action": "place",
+    "node_id": "SCH_32_G6Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6Б",
+    "position": [
+      -3,
+      3
+    ],
+    "phase_id": "PHASE_SCH_32_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 51,
+    "action": "place",
+    "node_id": "SCH_32_G6Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6Б",
+    "position": [
+      -4,
+      3
+    ],
+    "phase_id": "PHASE_SCH_32_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 52,
+    "action": "place",
+    "node_id": "SCH_32_G6Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6Б",
+    "position": [
+      -4,
+      2
+    ],
+    "phase_id": "PHASE_SCH_32_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 53,
+    "action": "place",
+    "node_id": "SCH_32_G6В_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6В",
+    "position": [
+      5,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_32_G6В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 54,
+    "action": "place",
+    "node_id": "SCH_32_G6В_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6В",
+    "position": [
+      5,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_32_G6В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 55,
+    "action": "place",
+    "node_id": "SCH_32_G6В_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6В",
+    "position": [
+      5,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_32_G6В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 56,
+    "action": "place",
+    "node_id": "SCH_32_G6В_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6В",
+    "position": [
+      5,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_32_G6В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 57,
+    "action": "place",
+    "node_id": "SCH_32_G6В_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6В",
+    "position": [
+      4,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_32_G6В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 58,
+    "action": "place",
+    "node_id": "SCH_32_G6В_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6В",
+    "position": [
+      4,
+      1
+    ],
+    "phase_id": "PHASE_SCH_32_G6В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 59,
+    "action": "place",
+    "node_id": "SCH_32_G6В_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6В",
+    "position": [
+      3,
+      2
+    ],
+    "phase_id": "PHASE_SCH_32_G6В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 60,
+    "action": "place",
+    "node_id": "SCH_32_G6В_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_32_G6В",
+    "position": [
+      5,
+      0
+    ],
+    "phase_id": "PHASE_SCH_32_G6В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 61,
+    "action": "place",
+    "node_id": "SCH_32_G8А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8А",
+    "position": [
+      0,
+      3
+    ],
+    "phase_id": "PHASE_SCH_32_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 62,
+    "action": "place",
+    "node_id": "SCH_32_G8А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8А",
+    "position": [
+      1,
+      3
+    ],
+    "phase_id": "PHASE_SCH_32_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 63,
+    "action": "place",
+    "node_id": "SCH_32_G8А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8А",
+    "position": [
+      0,
+      4
+    ],
+    "phase_id": "PHASE_SCH_32_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 64,
+    "action": "place",
+    "node_id": "SCH_32_G8А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8А",
+    "position": [
+      -1,
+      4
+    ],
+    "phase_id": "PHASE_SCH_32_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 65,
+    "action": "place",
+    "node_id": "SCH_32_G8А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8А",
+    "position": [
+      -2,
+      4
+    ],
+    "phase_id": "PHASE_SCH_32_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 66,
+    "action": "place",
+    "node_id": "SCH_32_G8Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8Б",
+    "position": [
+      5,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_32_G8Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 67,
+    "action": "place",
+    "node_id": "SCH_32_G8Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8Б",
+    "position": [
+      4,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_32_G8Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 68,
+    "action": "place",
+    "node_id": "SCH_32_G8Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8Б",
+    "position": [
+      2,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_32_G8Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 69,
+    "action": "place",
+    "node_id": "SCH_32_G8Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8Б",
+    "position": [
+      6,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_32_G8Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 70,
+    "action": "place",
+    "node_id": "SCH_32_G8Б_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8Б",
+    "position": [
+      6,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_32_G8Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 71,
+    "action": "place",
+    "node_id": "SCH_32_G8Б_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_32_G8Б",
+    "position": [
+      6,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_32_G8Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 72,
+    "action": "place",
+    "node_id": "SCH_32_G10А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_32_G10А",
+    "position": [
+      5,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_32_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 73,
+    "action": "place",
+    "node_id": "SCH_32_G10А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_32_G10А",
+    "position": [
+      4,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_32_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 74,
+    "action": "place",
+    "node_id": "SCH_32_G10А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_32_G10А",
+    "position": [
+      3,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_32_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 75,
+    "action": "place",
+    "node_id": "SCH_32_G10А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_32_G10А",
+    "position": [
+      2,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_32_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 76,
+    "action": "place",
+    "node_id": "SCH_32_G10А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_32_G10А",
+    "position": [
+      1,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_32_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 77,
+    "action": "place",
+    "node_id": "SCH_32_G11А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_32_G11А",
+    "position": [
+      -3,
+      4
+    ],
+    "phase_id": "PHASE_SCH_32_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 78,
+    "action": "place",
+    "node_id": "SCH_32_G11А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_32_G11А",
+    "position": [
+      -4,
+      4
+    ],
+    "phase_id": "PHASE_SCH_32_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 79,
+    "action": "place",
+    "node_id": "SCH_32_G11А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_32_G11А",
+    "position": [
+      -4,
+      1
+    ],
+    "phase_id": "PHASE_SCH_32_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 80,
+    "action": "place",
+    "node_id": "SCH_32_G11А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_32_G11А",
+    "position": [
+      -1,
+      5
+    ],
+    "phase_id": "PHASE_SCH_32_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 81,
+    "action": "place",
+    "node_id": "SCH_32_G11А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_32_G11А",
+    "position": [
+      -2,
+      5
+    ],
+    "phase_id": "PHASE_SCH_32_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 82,
+    "action": "place",
+    "node_id": "SCH_32_G11А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_32_G11А",
+    "position": [
+      -3,
+      5
+    ],
+    "phase_id": "PHASE_SCH_32_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 83,
+    "action": "place",
+    "node_id": "SCH_32_G11А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_32_G11А",
+    "position": [
+      -4,
+      5
+    ],
+    "phase_id": "PHASE_SCH_32_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 84,
+    "action": "place",
+    "node_id": "SCH_48_G6А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6А",
+    "position": [
+      1,
+      4
+    ],
+    "phase_id": "PHASE_SCH_48_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 85,
+    "action": "place",
+    "node_id": "SCH_48_G6А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6А",
+    "position": [
+      2,
+      3
+    ],
+    "phase_id": "PHASE_SCH_48_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 86,
+    "action": "place",
+    "node_id": "SCH_48_G6А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6А",
+    "position": [
+      0,
+      5
+    ],
+    "phase_id": "PHASE_SCH_48_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 87,
+    "action": "place",
+    "node_id": "SCH_48_G6А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6А",
+    "position": [
+      1,
+      5
+    ],
+    "phase_id": "PHASE_SCH_48_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 88,
+    "action": "place",
+    "node_id": "SCH_48_G6А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6А",
+    "position": [
+      2,
+      4
+    ],
+    "phase_id": "PHASE_SCH_48_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 89,
+    "action": "place",
+    "node_id": "SCH_48_G6А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6А",
+    "position": [
+      3,
+      3
+    ],
+    "phase_id": "PHASE_SCH_48_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 90,
+    "action": "place",
+    "node_id": "SCH_48_G6А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6А",
+    "position": [
+      4,
+      2
+    ],
+    "phase_id": "PHASE_SCH_48_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 91,
+    "action": "place",
+    "node_id": "SCH_48_G6А_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6А",
+    "position": [
+      5,
+      1
+    ],
+    "phase_id": "PHASE_SCH_48_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 92,
+    "action": "place",
+    "node_id": "SCH_48_G6А_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6А",
+    "position": [
+      -4,
+      6
+    ],
+    "phase_id": "PHASE_SCH_48_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 93,
+    "action": "place",
+    "node_id": "SCH_48_G6Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6Б",
+    "position": [
+      6,
+      0
+    ],
+    "phase_id": "PHASE_SCH_48_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 94,
+    "action": "place",
+    "node_id": "SCH_48_G6Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6Б",
+    "position": [
+      6,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_48_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 95,
+    "action": "place",
+    "node_id": "SCH_48_G6Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6Б",
+    "position": [
+      2,
+      5
+    ],
+    "phase_id": "PHASE_SCH_48_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 96,
+    "action": "place",
+    "node_id": "SCH_48_G6Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6Б",
+    "position": [
+      3,
+      4
+    ],
+    "phase_id": "PHASE_SCH_48_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 97,
+    "action": "place",
+    "node_id": "SCH_48_G6Б_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6Б",
+    "position": [
+      4,
+      3
+    ],
+    "phase_id": "PHASE_SCH_48_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 98,
+    "action": "place",
+    "node_id": "SCH_48_G6Б_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_48_G6Б",
+    "position": [
+      5,
+      2
+    ],
+    "phase_id": "PHASE_SCH_48_G6Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 99,
+    "action": "place",
+    "node_id": "SCH_48_G7А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G7А",
+    "position": [
+      7,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_48_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 100,
+    "action": "place",
+    "node_id": "SCH_48_G7А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G7А",
+    "position": [
+      7,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_48_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 101,
+    "action": "place",
+    "node_id": "SCH_48_G7А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G7А",
+    "position": [
+      7,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_48_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 102,
+    "action": "place",
+    "node_id": "SCH_48_G7А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_48_G7А",
+    "position": [
+      7,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_48_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 103,
+    "action": "place",
+    "node_id": "SCH_48_G7А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_48_G7А",
+    "position": [
+      7,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_48_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 104,
+    "action": "place",
+    "node_id": "SCH_48_G7А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_48_G7А",
+    "position": [
+      6,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_48_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 105,
+    "action": "place",
+    "node_id": "SCH_48_G7А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_48_G7А",
+    "position": [
+      6,
+      1
+    ],
+    "phase_id": "PHASE_SCH_48_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 106,
+    "action": "place",
+    "node_id": "SCH_48_G7А_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_48_G7А",
+    "position": [
+      7,
+      0
+    ],
+    "phase_id": "PHASE_SCH_48_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 107,
+    "action": "place",
+    "node_id": "SCH_48_G7А_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_48_G7А",
+    "position": [
+      8,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_48_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 108,
+    "action": "place",
+    "node_id": "SCH_48_G8А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G8А",
+    "position": [
+      -2,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_48_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 109,
+    "action": "place",
+    "node_id": "SCH_48_G8А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G8А",
+    "position": [
+      -1,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_48_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 110,
+    "action": "place",
+    "node_id": "SCH_48_G8А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G8А",
+    "position": [
+      0,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_48_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 111,
+    "action": "place",
+    "node_id": "SCH_48_G8А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_48_G8А",
+    "position": [
+      1,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_48_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 112,
+    "action": "place",
+    "node_id": "SCH_48_G8А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_48_G8А",
+    "position": [
+      -3,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_48_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 113,
+    "action": "place",
+    "node_id": "SCH_48_G9А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9А",
+    "position": [
+      7,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_48_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 114,
+    "action": "place",
+    "node_id": "SCH_48_G9А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9А",
+    "position": [
+      6,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_48_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 115,
+    "action": "place",
+    "node_id": "SCH_48_G9А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9А",
+    "position": [
+      8,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_48_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 116,
+    "action": "place",
+    "node_id": "SCH_48_G9А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9А",
+    "position": [
+      8,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_48_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 117,
+    "action": "place",
+    "node_id": "SCH_48_G9А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9А",
+    "position": [
+      8,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_48_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 118,
+    "action": "place",
+    "node_id": "SCH_48_G9А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9А",
+    "position": [
+      3,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_48_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 119,
+    "action": "place",
+    "node_id": "SCH_48_G9А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9А",
+    "position": [
+      8,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_48_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 120,
+    "action": "place",
+    "node_id": "SCH_48_G9А_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9А",
+    "position": [
+      8,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_48_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 121,
+    "action": "place",
+    "node_id": "SCH_48_G9А_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9А",
+    "position": [
+      4,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_48_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 122,
+    "action": "place",
+    "node_id": "SCH_48_G9Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9Б",
+    "position": [
+      5,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_48_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 123,
+    "action": "place",
+    "node_id": "SCH_48_G9Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9Б",
+    "position": [
+      7,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_48_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 124,
+    "action": "place",
+    "node_id": "SCH_48_G9Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9Б",
+    "position": [
+      6,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_48_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 125,
+    "action": "place",
+    "node_id": "SCH_48_G9Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9Б",
+    "position": [
+      2,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_48_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 126,
+    "action": "place",
+    "node_id": "SCH_48_G9Б_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9Б",
+    "position": [
+      3,
+      -8
+    ],
+    "phase_id": "PHASE_SCH_48_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 127,
+    "action": "place",
+    "node_id": "SCH_48_G9Б_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9Б",
+    "position": [
+      4,
+      -8
+    ],
+    "phase_id": "PHASE_SCH_48_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 128,
+    "action": "place",
+    "node_id": "SCH_48_G9Б_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9Б",
+    "position": [
+      5,
+      -8
+    ],
+    "phase_id": "PHASE_SCH_48_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 129,
+    "action": "place",
+    "node_id": "SCH_48_G9Б_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9Б",
+    "position": [
+      8,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_48_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 130,
+    "action": "place",
+    "node_id": "SCH_48_G9Б_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9Б",
+    "position": [
+      6,
+      -8
+    ],
+    "phase_id": "PHASE_SCH_48_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 131,
+    "action": "place",
+    "node_id": "SCH_48_G9В_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9В",
+    "position": [
+      -5,
+      5
+    ],
+    "phase_id": "PHASE_SCH_48_G9В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 132,
+    "action": "place",
+    "node_id": "SCH_48_G9В_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9В",
+    "position": [
+      -5,
+      4
+    ],
+    "phase_id": "PHASE_SCH_48_G9В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 133,
+    "action": "place",
+    "node_id": "SCH_48_G9В_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9В",
+    "position": [
+      -5,
+      3
+    ],
+    "phase_id": "PHASE_SCH_48_G9В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 134,
+    "action": "place",
+    "node_id": "SCH_48_G9В_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9В",
+    "position": [
+      -5,
+      2
+    ],
+    "phase_id": "PHASE_SCH_48_G9В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 135,
+    "action": "place",
+    "node_id": "SCH_48_G9В_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9В",
+    "position": [
+      -5,
+      6
+    ],
+    "phase_id": "PHASE_SCH_48_G9В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 136,
+    "action": "place",
+    "node_id": "SCH_48_G9В_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9В",
+    "position": [
+      -6,
+      6
+    ],
+    "phase_id": "PHASE_SCH_48_G9В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 137,
+    "action": "place",
+    "node_id": "SCH_48_G9В_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9В",
+    "position": [
+      -6,
+      5
+    ],
+    "phase_id": "PHASE_SCH_48_G9В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 138,
+    "action": "place",
+    "node_id": "SCH_48_G9В_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_48_G9В",
+    "position": [
+      -3,
+      6
+    ],
+    "phase_id": "PHASE_SCH_48_G9В",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 139,
+    "action": "place",
+    "node_id": "SCH_48_G10А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10А",
+    "position": [
+      -2,
+      6
+    ],
+    "phase_id": "PHASE_SCH_48_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 140,
+    "action": "place",
+    "node_id": "SCH_48_G10А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10А",
+    "position": [
+      -1,
+      6
+    ],
+    "phase_id": "PHASE_SCH_48_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 141,
+    "action": "place",
+    "node_id": "SCH_48_G10А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10А",
+    "position": [
+      -6,
+      7
+    ],
+    "phase_id": "PHASE_SCH_48_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 142,
+    "action": "place",
+    "node_id": "SCH_48_G10А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10А",
+    "position": [
+      -5,
+      7
+    ],
+    "phase_id": "PHASE_SCH_48_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 143,
+    "action": "place",
+    "node_id": "SCH_48_G10А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10А",
+    "position": [
+      -4,
+      7
+    ],
+    "phase_id": "PHASE_SCH_48_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 144,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -5,
+      1
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 145,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -4,
+      0
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 146,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -6,
+      4
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 147,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -6,
+      3
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 148,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -6,
+      2
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 149,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -6,
+      1
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 150,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -5,
+      0
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 151,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -4,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 152,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -7,
+      6
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 153,
+    "action": "place",
+    "node_id": "SCH_48_G10Б_STU_10",
+    "node_type": "student",
+    "parent_id": "SCH_48_G10Б",
+    "position": [
+      -7,
+      5
+    ],
+    "phase_id": "PHASE_SCH_48_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 154,
+    "action": "place",
+    "node_id": "SCH_48_G11А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_48_G11А",
+    "position": [
+      0,
+      6
+    ],
+    "phase_id": "PHASE_SCH_48_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 155,
+    "action": "place",
+    "node_id": "SCH_48_G11А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_48_G11А",
+    "position": [
+      -3,
+      7
+    ],
+    "phase_id": "PHASE_SCH_48_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 156,
+    "action": "place",
+    "node_id": "SCH_48_G11А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_48_G11А",
+    "position": [
+      -2,
+      7
+    ],
+    "phase_id": "PHASE_SCH_48_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 157,
+    "action": "place",
+    "node_id": "SCH_63_G5А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G5А",
+    "position": [
+      8,
+      0
+    ],
+    "phase_id": "PHASE_SCH_63_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 158,
+    "action": "place",
+    "node_id": "SCH_63_G5А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G5А",
+    "position": [
+      7,
+      1
+    ],
+    "phase_id": "PHASE_SCH_63_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 159,
+    "action": "place",
+    "node_id": "SCH_63_G5А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G5А",
+    "position": [
+      6,
+      2
+    ],
+    "phase_id": "PHASE_SCH_63_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 160,
+    "action": "place",
+    "node_id": "SCH_63_G5А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G5А",
+    "position": [
+      5,
+      3
+    ],
+    "phase_id": "PHASE_SCH_63_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 161,
+    "action": "place",
+    "node_id": "SCH_63_G5А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G5А",
+    "position": [
+      4,
+      4
+    ],
+    "phase_id": "PHASE_SCH_63_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 162,
+    "action": "place",
+    "node_id": "SCH_63_G5А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G5А",
+    "position": [
+      3,
+      5
+    ],
+    "phase_id": "PHASE_SCH_63_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 163,
+    "action": "place",
+    "node_id": "SCH_63_G5А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G5А",
+    "position": [
+      9,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_63_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 164,
+    "action": "place",
+    "node_id": "SCH_63_G5А_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_63_G5А",
+    "position": [
+      9,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_63_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 165,
+    "action": "place",
+    "node_id": "SCH_63_G5А_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_63_G5А",
+    "position": [
+      9,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_63_G5А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 166,
+    "action": "place",
+    "node_id": "SCH_63_G6А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G6А",
+    "position": [
+      2,
+      6
+    ],
+    "phase_id": "PHASE_SCH_63_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 167,
+    "action": "place",
+    "node_id": "SCH_63_G6А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G6А",
+    "position": [
+      1,
+      6
+    ],
+    "phase_id": "PHASE_SCH_63_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 168,
+    "action": "place",
+    "node_id": "SCH_63_G6А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G6А",
+    "position": [
+      8,
+      1
+    ],
+    "phase_id": "PHASE_SCH_63_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 169,
+    "action": "place",
+    "node_id": "SCH_63_G6А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G6А",
+    "position": [
+      7,
+      2
+    ],
+    "phase_id": "PHASE_SCH_63_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 170,
+    "action": "place",
+    "node_id": "SCH_63_G6А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G6А",
+    "position": [
+      6,
+      3
+    ],
+    "phase_id": "PHASE_SCH_63_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 171,
+    "action": "place",
+    "node_id": "SCH_63_G6А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G6А",
+    "position": [
+      5,
+      4
+    ],
+    "phase_id": "PHASE_SCH_63_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 172,
+    "action": "place",
+    "node_id": "SCH_63_G6А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G6А",
+    "position": [
+      4,
+      5
+    ],
+    "phase_id": "PHASE_SCH_63_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 173,
+    "action": "place",
+    "node_id": "SCH_63_G6А_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_63_G6А",
+    "position": [
+      3,
+      6
+    ],
+    "phase_id": "PHASE_SCH_63_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 174,
+    "action": "place",
+    "node_id": "SCH_63_G6А_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_63_G6А",
+    "position": [
+      2,
+      7
+    ],
+    "phase_id": "PHASE_SCH_63_G6А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 175,
+    "action": "place",
+    "node_id": "SCH_63_G7А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7А",
+    "position": [
+      1,
+      7
+    ],
+    "phase_id": "PHASE_SCH_63_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 176,
+    "action": "place",
+    "node_id": "SCH_63_G7А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7А",
+    "position": [
+      0,
+      7
+    ],
+    "phase_id": "PHASE_SCH_63_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 177,
+    "action": "place",
+    "node_id": "SCH_63_G7А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7А",
+    "position": [
+      -1,
+      7
+    ],
+    "phase_id": "PHASE_SCH_63_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 178,
+    "action": "place",
+    "node_id": "SCH_63_G7А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7А",
+    "position": [
+      -5,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 179,
+    "action": "place",
+    "node_id": "SCH_63_G7А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7А",
+    "position": [
+      1,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 180,
+    "action": "place",
+    "node_id": "SCH_63_G7А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7А",
+    "position": [
+      -4,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 181,
+    "action": "place",
+    "node_id": "SCH_63_G7А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7А",
+    "position": [
+      0,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G7А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 182,
+    "action": "place",
+    "node_id": "SCH_63_G7Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7Б",
+    "position": [
+      7,
+      -8
+    ],
+    "phase_id": "PHASE_SCH_63_G7Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 183,
+    "action": "place",
+    "node_id": "SCH_63_G7Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7Б",
+    "position": [
+      8,
+      -8
+    ],
+    "phase_id": "PHASE_SCH_63_G7Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 184,
+    "action": "place",
+    "node_id": "SCH_63_G7Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7Б",
+    "position": [
+      9,
+      -8
+    ],
+    "phase_id": "PHASE_SCH_63_G7Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 185,
+    "action": "place",
+    "node_id": "SCH_63_G7Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7Б",
+    "position": [
+      9,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_63_G7Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 186,
+    "action": "place",
+    "node_id": "SCH_63_G7Б_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7Б",
+    "position": [
+      9,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_63_G7Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 187,
+    "action": "place",
+    "node_id": "SCH_63_G7Б_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G7Б",
+    "position": [
+      4,
+      -9
+    ],
+    "phase_id": "PHASE_SCH_63_G7Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 188,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -2,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 189,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -3,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 190,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -4,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 191,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -5,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 192,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -6,
+      0
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 193,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -1,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 194,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -2,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 195,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -3,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 196,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -4,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 197,
+    "action": "place",
+    "node_id": "SCH_63_G8А_STU_10",
+    "node_type": "student",
+    "parent_id": "SCH_63_G8А",
+    "position": [
+      -5,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_63_G8А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 198,
+    "action": "place",
+    "node_id": "SCH_63_G9А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9А",
+    "position": [
+      9,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_63_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 199,
+    "action": "place",
+    "node_id": "SCH_63_G9А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9А",
+    "position": [
+      10,
+      -8
+    ],
+    "phase_id": "PHASE_SCH_63_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 200,
+    "action": "place",
+    "node_id": "SCH_63_G9А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9А",
+    "position": [
+      10,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_63_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 201,
+    "action": "place",
+    "node_id": "SCH_63_G9А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9А",
+    "position": [
+      10,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_63_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 202,
+    "action": "place",
+    "node_id": "SCH_63_G9А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9А",
+    "position": [
+      10,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_63_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 203,
+    "action": "place",
+    "node_id": "SCH_63_G9А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9А",
+    "position": [
+      10,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_63_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 204,
+    "action": "place",
+    "node_id": "SCH_63_G9А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9А",
+    "position": [
+      10,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_63_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 205,
+    "action": "place",
+    "node_id": "SCH_63_G9А_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9А",
+    "position": [
+      10,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_63_G9А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 206,
+    "action": "place",
+    "node_id": "SCH_63_G9Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9Б",
+    "position": [
+      9,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_63_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 207,
+    "action": "place",
+    "node_id": "SCH_63_G9Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9Б",
+    "position": [
+      10,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_63_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 208,
+    "action": "place",
+    "node_id": "SCH_63_G9Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9Б",
+    "position": [
+      9,
+      0
+    ],
+    "phase_id": "PHASE_SCH_63_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 209,
+    "action": "place",
+    "node_id": "SCH_63_G9Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9Б",
+    "position": [
+      11,
+      -8
+    ],
+    "phase_id": "PHASE_SCH_63_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 210,
+    "action": "place",
+    "node_id": "SCH_63_G9Б_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9Б",
+    "position": [
+      11,
+      -7
+    ],
+    "phase_id": "PHASE_SCH_63_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 211,
+    "action": "place",
+    "node_id": "SCH_63_G9Б_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9Б",
+    "position": [
+      11,
+      -6
+    ],
+    "phase_id": "PHASE_SCH_63_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 212,
+    "action": "place",
+    "node_id": "SCH_63_G9Б_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9Б",
+    "position": [
+      11,
+      -5
+    ],
+    "phase_id": "PHASE_SCH_63_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 213,
+    "action": "place",
+    "node_id": "SCH_63_G9Б_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_63_G9Б",
+    "position": [
+      11,
+      -4
+    ],
+    "phase_id": "PHASE_SCH_63_G9Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 214,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      10,
+      0
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 215,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      9,
+      1
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 216,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      8,
+      2
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 217,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      7,
+      3
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 218,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      6,
+      4
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 219,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      5,
+      5
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 220,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      4,
+      6
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 221,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      11,
+      -3
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 222,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      11,
+      -2
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 223,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_10",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      11,
+      -1
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 224,
+    "action": "place",
+    "node_id": "SCH_63_G10А_STU_11",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10А",
+    "position": [
+      11,
+      0
+    ],
+    "phase_id": "PHASE_SCH_63_G10А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 225,
+    "action": "place",
+    "node_id": "SCH_63_G10Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10Б",
+    "position": [
+      3,
+      7
+    ],
+    "phase_id": "PHASE_SCH_63_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 226,
+    "action": "place",
+    "node_id": "SCH_63_G10Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10Б",
+    "position": [
+      10,
+      1
+    ],
+    "phase_id": "PHASE_SCH_63_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 227,
+    "action": "place",
+    "node_id": "SCH_63_G10Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10Б",
+    "position": [
+      9,
+      2
+    ],
+    "phase_id": "PHASE_SCH_63_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 228,
+    "action": "place",
+    "node_id": "SCH_63_G10Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10Б",
+    "position": [
+      8,
+      3
+    ],
+    "phase_id": "PHASE_SCH_63_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 229,
+    "action": "place",
+    "node_id": "SCH_63_G10Б_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10Б",
+    "position": [
+      7,
+      4
+    ],
+    "phase_id": "PHASE_SCH_63_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 230,
+    "action": "place",
+    "node_id": "SCH_63_G10Б_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10Б",
+    "position": [
+      6,
+      5
+    ],
+    "phase_id": "PHASE_SCH_63_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 231,
+    "action": "place",
+    "node_id": "SCH_63_G10Б_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10Б",
+    "position": [
+      5,
+      6
+    ],
+    "phase_id": "PHASE_SCH_63_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 232,
+    "action": "place",
+    "node_id": "SCH_63_G10Б_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_63_G10Б",
+    "position": [
+      4,
+      7
+    ],
+    "phase_id": "PHASE_SCH_63_G10Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 233,
+    "action": "place",
+    "node_id": "SCH_63_G11А_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11А",
+    "position": [
+      2,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 234,
+    "action": "place",
+    "node_id": "SCH_63_G11А_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11А",
+    "position": [
+      -3,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 235,
+    "action": "place",
+    "node_id": "SCH_63_G11А_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11А",
+    "position": [
+      -1,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 236,
+    "action": "place",
+    "node_id": "SCH_63_G11А_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11А",
+    "position": [
+      -2,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 237,
+    "action": "place",
+    "node_id": "SCH_63_G11А_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11А",
+    "position": [
+      3,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 238,
+    "action": "place",
+    "node_id": "SCH_63_G11А_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11А",
+    "position": [
+      2,
+      9
+    ],
+    "phase_id": "PHASE_SCH_63_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 239,
+    "action": "place",
+    "node_id": "SCH_63_G11А_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11А",
+    "position": [
+      -5,
+      9
+    ],
+    "phase_id": "PHASE_SCH_63_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 240,
+    "action": "place",
+    "node_id": "SCH_63_G11А_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11А",
+    "position": [
+      1,
+      9
+    ],
+    "phase_id": "PHASE_SCH_63_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 241,
+    "action": "place",
+    "node_id": "SCH_63_G11А_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11А",
+    "position": [
+      -4,
+      9
+    ],
+    "phase_id": "PHASE_SCH_63_G11А",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 242,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_01",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -7,
+      3
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 243,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_02",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -7,
+      4
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 244,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_03",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -7,
+      7
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 245,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_04",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -7,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 246,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_05",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -6,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 247,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_06",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -7,
+      2
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 248,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_07",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -8,
+      3
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 249,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_08",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -8,
+      4
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 250,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_09",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -8,
+      5
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 251,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_10",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -8,
+      6
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 252,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_11",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -8,
+      7
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  },
+  {
+    "step_id": 253,
+    "action": "place",
+    "node_id": "SCH_63_G11Б_STU_12",
+    "node_type": "student",
+    "parent_id": "SCH_63_G11Б",
+    "position": [
+      -8,
+      8
+    ],
+    "phase_id": "PHASE_SCH_63_G11Б",
+    "removed_steps": 0,
+    "reason": ""
+  }
+]
